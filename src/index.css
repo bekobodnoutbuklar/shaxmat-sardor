@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f5f5f7;
+  color: #222;
+  -webkit-tap-highlight-color: transparent;
+}
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 10px 12px;
+  gap: 8px;
+}
+h1 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+.status {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #444;
+}
+.msg {
+  font-weight: 800;
+  color: #b00020;
+  margin: 4px 0 6px;
+}
+.turn {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+.board-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  justify-content: center;
+  touch-action: none;
+}
+.promotion {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 20;
+  border-radius: 12px;
+}
+.promotion span {
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #fff;
+}
+.promotion button {
+  background: #fff;
+  color: #222;
+  border: none;
+  border-radius: 10px;
+  width: 52px;
+  height: 52px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.promotion button:active {
+  background: #e5e5e5;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+  margin: 10px 0 6px;
+}
+button {
+  flex: 1 1 110px;
+  min-width: 90px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: 1px solid #444;
+  background: #fff;
+  color: #222;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:active {
+  background: #f0f0f0;
+}
+.history {
+  width: 100%;
+  max-width: 560px;
+  margin-top: 8px;
+}
+.history h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #444;
+}
+.movelist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.move {
+  padding: 4px 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: #fff;
+}
+.move.white {
+  border-color: #2196f3;
+  color: #2196f3;
+}
+.move.black {
+  border-color: #b00020;
+  color: #b00020;
+}
